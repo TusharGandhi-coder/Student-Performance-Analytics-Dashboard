@@ -5,7 +5,7 @@ st.set_page_config( page_title="Student Performance Dashboard", layout="wide")
 
 st.title("Student Performance Analytics Dashboard")
 
-df = pd.read_csv(r"C:\Users\gandh\OneDrive\Desktop\Student_Performance_Analytics\Data.csv")
+df = pd.read_csv("Data.csv")
 
 st.sidebar.header("Dashboard Filters")
 
@@ -40,27 +40,27 @@ col1, col2, col3 = st.columns(3)
 
 with col1:
     st.subheader("📈 Average Subject Scores")
-    st.image("../images/avg_scores.png")
+    st.image("images/avg_scores.png")
 
 with col2:
     st.subheader("👨 Gender Analysis")
-    st.image("../images/gender_analysis.png")
+    st.image("images/gender_analysis.png")
 
 with col3:
     st.subheader("👨 Parental Education Analysis")
-    st.image("../images/impact_of_parent_edu.png")
+    st.image("images/impact_of_parent_edu.png")
 
 # Row 2
 col1, col2 = st.columns(2)
 
 with col1:
     st.subheader("📚 Test Preparation Analysis")
-    st.image("../images/test_preparation.png")
+    st.image("images/test_preparation.png")
 
 with col2:
     st.subheader("🥧 Performance Category Distribution")
-    st.image("../images/performance_category.png")
-    st.image("../images/performance_category_pie.png")
+    st.image("images/performance_category.png")
+    st.image("images/performance_category_pie.png")
 
 
 
@@ -69,11 +69,11 @@ col1, col2 = st.columns(2)
 
 with col1:
     st.subheader("🔥 Correlation Heatmap")
-    st.image("../images/correlation_heatmap.png")
+    st.image("images/correlation_heatmap.png")
 
 with col2:
     st.subheader("📊 Score Distribution")
-    st.image("../images/score_distribution.png")
+    st.image("images/score_distribution.png")
 
 st.divider()
 
